@@ -1,5 +1,23 @@
 ## Hi there 👋
 
+# Hi there, I'm Rajnish Kumar 👋
+
+🎓 B.Tech CSE Student at CGC University, Mohali
+
+💻 Aspiring Software Developer
+
+🌱 Currently Learning:
+- C Programming
+- C++
+- Data Structures and Algorithms
+
+🎯 My Goals:
+- Improve my programming skills
+- Build real-world projects
+- Become a Software Engineer
+
+📫 Let's Connect and Learn Together!
+
 <!--
 **rajnish444335-alt/rajnish444335-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
